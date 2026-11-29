@@ -27,26 +27,25 @@ Best way to reach out is via [Twitter DMs](https://twitter.com/blocksnmore), but
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C381%20hrs-blue?style=for-the-badge)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.38%20million%20lines%20of%20code-blue?style=for-the-badge)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.39%20million%20lines%20of%20code-blue?style=for-the-badge)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-TypeScript               5 hrs 18 mins       ████████████████░░░░░░░░░   65.07 % 
-JavaScript               1 hr 54 mins        ██████░░░░░░░░░░░░░░░░░░░   23.28 % 
-JSON                     23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
-YAML                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.19 % 
-Caddyfile                6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+JavaScript               1 hr 54 mins        ██████████████████░░░░░░░   71.63 % 
+JSON                     23 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
+YAML                     15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
+Bash                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
+Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 🔥 Editors: 
-VS Code                  8 hrs 9 mins        █████████████████████████   100.00 % 
+VS Code                  2 hrs 39 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      5 hrs 30 mins       █████████████████░░░░░░░░   67.49 % 
-Linux                    2 hrs 39 mins       ████████░░░░░░░░░░░░░░░░░   32.51 % 
+Linux                    2 hrs 39 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 11/28/2026 15:07:54 UTC
+ Last Updated on 11/29/2026 15:09:05 UTC
 <!--END_SECTION:waka-->
