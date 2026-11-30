@@ -25,7 +25,7 @@ Best way to reach out is via [Twitter DMs](https://twitter.com/blocksnmore), but
 
 #### Wakatime IDE Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C381%20hrs-blue?style=for-the-badge)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C383%20hrs%2025%20mins-blue?style=for-the-badge)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.39%20million%20lines%20of%20code-blue?style=for-the-badge)
 
@@ -33,19 +33,20 @@ Best way to reach out is via [Twitter DMs](https://twitter.com/blocksnmore), but
 
 ```text
 💬 Programming Languages: 
-JavaScript               1 hr 54 mins        ██████████████████░░░░░░░   71.63 % 
-JSON                     23 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
-YAML                     15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
-Bash                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
-Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+TypeScript               2 hrs 22 mins       ████████████░░░░░░░░░░░░░   47.01 % 
+JavaScript               1 hr 54 mins        █████████░░░░░░░░░░░░░░░░   37.53 % 
+JSON                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
+YAML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.11 % 
+Bash                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 39 mins       █████████████████████████   100.00 % 
+VS Code                  5 hrs 3 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    2 hrs 39 mins       █████████████████████████   100.00 % 
+Linux                    2 hrs 39 mins       █████████████░░░░░░░░░░░░   52.40 % 
+Mac                      2 hrs 24 mins       ████████████░░░░░░░░░░░░░   47.60 % 
 ```
 
 
- Last Updated on 11/29/2026 15:09:05 UTC
+ Last Updated on 11/30/2026 18:28:23 UTC
 <!--END_SECTION:waka-->
