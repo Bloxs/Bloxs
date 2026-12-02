@@ -25,7 +25,7 @@ Best way to reach out is via [Twitter DMs](https://twitter.com/blocksnmore), but
 
 #### Wakatime IDE Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C383%20hrs%2025%20mins-blue?style=for-the-badge)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C384%20hrs%2044%20mins-blue?style=for-the-badge)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.39%20million%20lines%20of%20code-blue?style=for-the-badge)
 
@@ -33,20 +33,20 @@ Best way to reach out is via [Twitter DMs](https://twitter.com/blocksnmore), but
 
 ```text
 💬 Programming Languages: 
-TypeScript               2 hrs 22 mins       ████████████░░░░░░░░░░░░░   47.01 % 
-JavaScript               1 hr 54 mins        █████████░░░░░░░░░░░░░░░░   37.53 % 
-JSON                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
-YAML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.11 % 
-Bash                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
+TypeScript               3 hrs 41 mins       ██████████████░░░░░░░░░░░   57.70 % 
+JavaScript               1 hr 54 mins        ███████░░░░░░░░░░░░░░░░░░   29.73 % 
+JSON                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
+YAML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.05 % 
+Bash                     8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 3 mins        █████████████████████████   100.00 % 
+VS Code                  6 hrs 23 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    2 hrs 39 mins       █████████████░░░░░░░░░░░░   52.40 % 
-Mac                      2 hrs 24 mins       ████████████░░░░░░░░░░░░░   47.60 % 
+Mac                      3 hrs 44 mins       ███████████████░░░░░░░░░░   58.49 % 
+Linux                    2 hrs 39 mins       ██████████░░░░░░░░░░░░░░░   41.51 % 
 ```
 
 
- Last Updated on 11/30/2026 18:28:23 UTC
+ Last Updated on 12/02/2026 01:19:49 UTC
 <!--END_SECTION:waka-->
