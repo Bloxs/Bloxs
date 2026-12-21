@@ -29,6 +29,23 @@ Best way to reach out is via [Twitter DMs](https://twitter.com/blocksnmore), but
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.39%20million%20lines%20of%20code-blue?style=for-the-badge)
 
+📊 **This Week I Spent My Time On** 
 
- Last Updated on 12/20/2026 11:43:43 UTC
+```text
+💬 Programming Languages: 
+TypeScript               20 hrs 57 mins      ███████████████████████░░   93.89 % 
+Bash                     56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.19 % 
+CSS                      10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+TSConfig                 7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+Caddyfile                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+
+🔥 Editors: 
+VS Code                  22 hrs 19 mins      █████████████████████████   100.00 % 
+
+💻 Operating System: 
+Mac                      22 hrs 19 mins      █████████████████████████   100.00 % 
+```
+
+
+ Last Updated on 12/21/2026 14:21:15 UTC
 <!--END_SECTION:waka-->
