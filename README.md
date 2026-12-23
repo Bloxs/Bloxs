@@ -25,7 +25,7 @@ Best way to reach out is via [Twitter DMs](https://twitter.com/blocksnmore), but
 
 #### Wakatime IDE Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C459%20hrs%2016%20mins-blue?style=for-the-badge)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C464%20hrs%2015%20mins-blue?style=for-the-badge)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.39%20million%20lines%20of%20code-blue?style=for-the-badge)
 
@@ -33,19 +33,19 @@ Best way to reach out is via [Twitter DMs](https://twitter.com/blocksnmore), but
 
 ```text
 💬 Programming Languages: 
-TypeScript               20 hrs 57 mins      ███████████████████████░░   93.89 % 
-Bash                     56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.19 % 
-CSS                      10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
-TSConfig                 7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
-Caddyfile                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+TypeScript               20 hrs 52 mins      ████████████████████████░   95.17 % 
+Bash                     56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+Caddyfile                3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 🔥 Editors: 
-VS Code                  22 hrs 19 mins      █████████████████████████   100.00 % 
+VS Code                  21 hrs 56 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      22 hrs 19 mins      █████████████████████████   100.00 % 
+Mac                      21 hrs 56 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 12/22/2026 13:34:43 UTC
+ Last Updated on 12/23/2026 13:11:51 UTC
 <!--END_SECTION:waka-->
