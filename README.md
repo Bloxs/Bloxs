@@ -33,19 +33,18 @@ Best way to reach out is via [Twitter DMs](https://twitter.com/blocksnmore), but
 
 ```text
 💬 Programming Languages: 
-TypeScript               16 hrs 50 mins      █████████████████████████   98.79 % 
-Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
-Caddyfile                3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
-TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+TypeScript               11 hrs 17 mins      █████████████████████████   99.38 % 
+Caddyfile                3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-VS Code                  17 hrs 3 mins       █████████████████████████   100.00 % 
+VS Code                  11 hrs 21 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      17 hrs 3 mins       █████████████████████████   100.00 % 
+Mac                      11 hrs 21 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 12/25/2026 13:08:47 UTC
+ Last Updated on 12/26/2026 12:32:00 UTC
 <!--END_SECTION:waka-->
